@@ -1,0 +1,61 @@
+OrderDate,OrderID,Customer,Region,Category,Product,Quantity,UnitPrice,Sales
+2025-01-04,ORD0001,Vikram Joshi,East,Accessories,USB Hub,2,1299,2598
+2025-02-07,ORD0002,Divya Rao,West,Home Office,Laptop Stand,3,1899,5697
+2025-03-10,ORD0003,Rahul Nair,North,Electronics,Webcam,4,2199,8796
+2025-04-13,ORD0004,Sara Ali,South,Accessories,USB Hub,1,2499,2499
+2025-05-16,ORD0005,Karthik Menon,East,Home Office,Laptop Stand,2,2999,5998
+2025-06-19,ORD0006,Meera Iyer,West,Electronics,Webcam,3,3499,10497
+2025-01-22,ORD0007,Dev Patel,North,Accessories,USB Hub,4,699,2796
+2025-02-25,ORD0008,Nila Shah,South,Home Office,Laptop Stand,1,1299,1299
+2025-03-01,ORD0009,Arjun Das,East,Electronics,Webcam,2,1899,3798
+2025-04-04,ORD0010,Asha Kumar,West,Accessories,USB Hub,3,2199,6597
+2025-05-07,ORD0011,Vikram Joshi,North,Home Office,Laptop Stand,4,2499,9996
+2025-06-10,ORD0012,Divya Rao,South,Electronics,Webcam,1,2999,2999
+2025-01-13,ORD0013,Rahul Nair,East,Accessories,USB Hub,2,3499,6998
+2025-02-16,ORD0014,Sara Ali,West,Home Office,Laptop Stand,3,699,2097
+2025-03-19,ORD0015,Karthik Menon,North,Electronics,Webcam,4,1299,5196
+2025-04-22,ORD0016,Meera Iyer,South,Accessories,USB Hub,1,1899,1899
+2025-05-25,ORD0017,Dev Patel,East,Home Office,Laptop Stand,2,2199,4398
+2025-06-01,ORD0018,Nila Shah,West,Electronics,Webcam,3,2499,7497
+2025-01-04,ORD0019,Arjun Das,North,Accessories,USB Hub,4,2999,11996
+2025-02-07,ORD0020,Asha Kumar,South,Home Office,Laptop Stand,1,3499,3499
+2025-03-10,ORD0021,Vikram Joshi,East,Electronics,Webcam,2,699,1398
+2025-04-13,ORD0022,Divya Rao,West,Accessories,USB Hub,3,1299,3897
+2025-05-16,ORD0023,Rahul Nair,North,Home Office,Laptop Stand,4,1899,7596
+2025-06-19,ORD0024,Sara Ali,South,Electronics,Webcam,1,2199,2199
+2025-01-22,ORD0025,Karthik Menon,East,Accessories,USB Hub,2,2499,4998
+2025-02-25,ORD0026,Meera Iyer,West,Home Office,Laptop Stand,3,2999,8997
+2025-03-01,ORD0027,Dev Patel,North,Electronics,Webcam,4,3499,13996
+2025-04-04,ORD0028,Nila Shah,South,Accessories,USB Hub,1,699,699
+2025-05-07,ORD0029,Arjun Das,East,Home Office,Laptop Stand,2,1299,2598
+2025-06-10,ORD0030,Asha Kumar,West,Electronics,Webcam,3,1899,5697
+2025-01-13,ORD0031,Vikram Joshi,North,Accessories,USB Hub,4,2199,8796
+2025-02-16,ORD0032,Divya Rao,South,Home Office,Laptop Stand,1,2499,2499
+2025-03-19,ORD0033,Rahul Nair,East,Electronics,Webcam,2,2999,5998
+2025-04-22,ORD0034,Sara Ali,West,Accessories,USB Hub,3,3499,10497
+2025-05-25,ORD0035,Karthik Menon,North,Home Office,Laptop Stand,4,699,2796
+2025-06-01,ORD0036,Meera Iyer,South,Electronics,Webcam,1,1299,1299
+2025-01-04,ORD0037,Dev Patel,East,Accessories,USB Hub,2,1899,3798
+2025-02-07,ORD0038,Nila Shah,West,Home Office,Laptop Stand,3,2199,6597
+2025-03-10,ORD0039,Arjun Das,North,Electronics,Webcam,4,2499,9996
+2025-04-13,ORD0040,Asha Kumar,South,Accessories,USB Hub,1,2999,2999
+2025-05-16,ORD0041,Vikram Joshi,East,Home Office,Laptop Stand,2,3499,6998
+2025-06-19,ORD0042,Divya Rao,West,Electronics,Webcam,3,699,2097
+2025-01-22,ORD0043,Rahul Nair,North,Accessories,USB Hub,4,1299,5196
+2025-02-25,ORD0044,Sara Ali,South,Home Office,Laptop Stand,1,1899,1899
+2025-03-01,ORD0045,Karthik Menon,East,Electronics,Webcam,2,2199,4398
+2025-04-04,ORD0046,Meera Iyer,West,Accessories,USB Hub,3,2499,7497
+2025-05-07,ORD0047,Dev Patel,North,Home Office,Laptop Stand,4,2999,11996
+2025-06-10,ORD0048,Nila Shah,South,Electronics,Webcam,1,3499,3499
+2025-01-13,ORD0049,Arjun Das,East,Accessories,USB Hub,2,699,1398
+2025-02-16,ORD0050,Asha Kumar,West,Home Office,Laptop Stand,3,1299,3897
+2025-03-19,ORD0051,Vikram Joshi,North,Electronics,Webcam,4,1899,7596
+2025-04-22,ORD0052,Divya Rao,South,Accessories,USB Hub,1,2199,2199
+2025-05-25,ORD0053,Rahul Nair,East,Home Office,Laptop Stand,2,2499,4998
+2025-06-01,ORD0054,Sara Ali,West,Electronics,Webcam,3,2999,8997
+2025-01-04,ORD0055,Karthik Menon,North,Accessories,USB Hub,4,3499,13996
+2025-02-07,ORD0056,Meera Iyer,South,Home Office,Laptop Stand,1,699,699
+2025-03-10,ORD0057,Dev Patel,East,Electronics,Webcam,2,1299,2598
+2025-04-13,ORD0058,Nila Shah,West,Accessories,USB Hub,3,1899,5697
+2025-05-16,ORD0059,Arjun Das,North,Home Office,Laptop Stand,4,2199,8796
+2025-06-19,ORD0060,Asha Kumar,South,Electronics,Webcam,1,2499,2499
